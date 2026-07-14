@@ -1,0 +1,41 @@
+.resume-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.resume-viewer {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.resume-viewer iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .resume-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .resume-actions {
+    justify-content: center;
+  }
+  .resume-viewer {
+    aspect-ratio: 4 / 5;
+  }
+}

@@ -1,0 +1,49 @@
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-mark-icon {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(0, 224, 255, 0.1));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(8px);
+  color: transparent;
+  background-clip: padding-box;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.logo-mark-icon::before {
+  content: 'S';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.logo-mark:hover .logo-mark-icon {
+  transform: rotate(-8deg) scale(1.06);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.35);
+}
+
+.logo-mark-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}

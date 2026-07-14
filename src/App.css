@@ -1,0 +1,20 @@
+main {
+  position: relative;
+  overflow-x: clip;
+}
+
+.about,
+.certificates {
+  background: var(--bg-elevated);
+}
+
+.skills,
+.projects,
+.resume,
+.contact {
+  background: var(--bg);
+}
+
+.section + .section {
+  border-top: 1px solid var(--border);
+}

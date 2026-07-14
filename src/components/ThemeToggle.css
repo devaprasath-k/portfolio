@@ -1,0 +1,30 @@
+.theme-toggle {
+  position: relative;
+  width: 54px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  transition: var(--transition-theme);
+}
+
+.theme-toggle-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  transition: transform 0.45s var(--ease), background 0.45s var(--ease);
+  transform: translateX(0);
+}
+
+.theme-toggle-thumb.is-light {
+  transform: translateX(24px);
+  background: linear-gradient(135deg, #ffb648, #ff8a3d);
+}
